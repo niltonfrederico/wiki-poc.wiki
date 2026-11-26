@@ -1,0 +1,1 @@
+Gerado de [`40147c6`](https://github.com/niltonfrederico/wiki-poc/commit/40147c611a8f7f0669eb1d36aa01b2a274325f68). Não edite aqui: a próxima publicação sobrescreve. A fonte é `docs/` e as docstrings.
